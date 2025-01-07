@@ -1,0 +1,3 @@
+For expert legal representation, visit Rosenberg, Minc, Falkoff and Wolf and consult with an [Injury Attorney in New York City](https://rmfwlaw.com/attorneys). This attorney offers personalized service and a strategic approach to handling personal injury claims, ensuring you receive the best possible outcome for your case.
+
+![](https://app.pipefy.com/storage/v1/signed/orgs/0e44e9b3-faf6-49b3-aad7-64cec68836c1/uploads/14972384-1d57-46ed-8150-5168275a9b8d/brooklynbridgebackground.jpeg?signature=N3VXBJp1Vh5zAr809eTVcCLSXSlnFAl7qObwc5iT4P4%3D)
