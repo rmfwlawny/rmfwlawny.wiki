@@ -1,0 +1,3 @@
+Rosenberg, Minc, Falkoff and Wolf connects you with a skilled [Pedestrian Accident Lawyer New York](https://rmfwlaw.com/practices/motor-vehicle-accidents/pedestrian-accidents) who specializes in handling pedestrian injury cases. Known for their commitment to achieving favorable results and providing personalized legal support, this lawyer is dedicated to securing the compensation you need.
+
+![](https://rmfwlaw.com/wp-content/uploads/2020/08/rosenberg-minc-oct-pedestrian-accidents-1.png.webp)
